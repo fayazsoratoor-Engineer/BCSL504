@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="4th.css">
+</head>
+<body>
+    <h2>Register Form</h2>
+    <form action="">
+        <label for="name" style="margin-right: 35px;">Name:</label>
+        <input type="text" id="name" name="name" required><br>
+        <label for="Lastname">Last Name:</label>
+        <input type="text" id="Lastname" name="Lastname" required><br>
+        <label for="email" style="margin-right: 40px;">Email:</label>
+        <input type="email" id="email" name="email" required><br>
+        <label for="password" style="margin-right: 10px;">Password:</label>
+        <input type="password" id="password" name="password" required><br>
+        <label for="dob" style="margin-right: 40px;">Date of Birth:</label>
+        <input style="padding-left: 10px;" type="date" id="dob" name="dob" required><br>
+
+        <label for="gender" style="margin-right: 180px;">Gender:</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">Male</label><br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">Female</label><br>
+        <label for="hobbies">Hobbies:</label>
+        <input type="checkbox" id="reading" name="hobbies" value="reading">
+        <label for="reading">Reading</label><br>
+        <input type="checkbox" id="traveling" name="hobbies" value="traveling">
+        <label for="traveling">Traveling</label><br>
+      
+         <label for="country">Country:</label>
+        <select id="country" name="country">
+            <option value="ind">India</option>
+            <option value="canada">Canada</option> 
+            <option value="uk">United Kingdom</option> 
+        </select>  <br>
+
+        <button type="submit">Register</button>
+        <button type="reset">Reset</button>
+    </form>
+</body>
+</html>

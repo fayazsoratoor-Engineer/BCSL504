@@ -1,0 +1,43 @@
+h2{
+    text-align: center;
+}
+
+h3{
+    color: #da0b0b;
+}
+p{
+    color: #8cbdc6;
+}
+
+div{
+    background-color: #f0f0f0;
+    padding: 10px;
+}
+
+div span{
+    color: #da0b0b;
+
+}
+
+span{
+    color: #8cbdc6;
+}
+time{
+    color: #da0b0b;
+    font-size: 18px;
+    display: block;
+    margin: 20px;
+}
+img{
+   border-radius: 20px;
+   border: 2px solid #da0b0b;
+   display: block;
+   margin: 20px auto;
+}
+a{
+    color: #8cbdc6;
+    text-decoration: none;
+}
+a:hover{
+    color: #da0b0b
+};
