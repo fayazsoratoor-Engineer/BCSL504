@@ -11,3 +11,8 @@ h1{
     text-align: center;
 }
 
+article{
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 20px;
+}
