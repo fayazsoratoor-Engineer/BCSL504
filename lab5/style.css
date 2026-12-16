@@ -17,7 +17,7 @@ section{
     margin: 30px;
 }
 .art1{
-    background-color: bisque;
+    background-color: rgb(252, 251, 249);
     position:relative;
     text-align: start;
     line-height: 2;
@@ -26,7 +26,8 @@ section{
     
 }
 .main{
-    color: white;
+    color: rgb(114, 82, 82);
+    word-spacing: 2px;
     
 }
 .pstrat{
