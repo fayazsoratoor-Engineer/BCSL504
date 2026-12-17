@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background-color: lightblue;
+            
+        }
+        h1{
+            text-align: center;
+        }
+        .calculator{
+            background-color: rgb(99, 35, 188);
+            padding: 50px;
+            text-align: center;
+            width: 50%;
+            position: relative;
+            left:400px;
+
+            
+        }
+        #num1{
+            width: 600px;
+            padding: 10px;
+        }
+        #num2{
+            padding: 10px;
+            width: 600px;
+            border: 6px solid black;
+        }
+        button {
+background-color: #3498db;
+color: white;
+padding: 10px 20px;
+border: none;
+border-radius: 5px;
+margin: 5px;
+font-size: 16px;
+cursor: pointer;
+}
+button:hover {
+background-color: #2980b9;
+}
+.result {
+margin-top: 20px;
+font-size: 20px;
+font-weight: bold;
+color: #e74c3c;
+}
+
+    </style>
+</head>
+<body>
+    <h1>Simple Calculator</h1>
+    <div class="calculator">
+        <input type="number" id="num1" placeholder="Enter first Number">
+       <br> <br><input type="number" id="num2" placeholder="Enter Second number">
+       <br><br><div class="buttons">
+            <button onclick="performOperation('sum')">Sum</button>
+            <button onclick="performOperation('product')">product</button>
+            <button onclick="performOperation('diff')">diff</button>
+            <button onclick="performOperation('remainder')">Remiander</button>
+            <button onclick="performOperation('quotient')">Quotient</button>
+            <button onclick="performOperation('power')">Power</button>
+            
+
+
+        </div>
+        <div class="result" id="result"></div>
+    </div>
+    <script>
+        function performOperation(operation){
+            let num1=parseFloat(document.getElementById('num1').value);
+            let num2=parseFloat(document.getElementById('num2').value);
+
+            let result;
+            switch(operation){
+                case 'sum':
+                    result=num1+"+"+num2+"="+(num1+num2);break;
+
+                    case 'diff':
+                    result=num1+"-"+num2+"="+(num1-num2);break;
+
+                    case 'product':
+                    result=num1+"*"+num2+"="+(num1*num2);break;
+
+                    case 'remainder':
+                    result=num1+"%"+num2+"="+(num1%num2);break;
+
+
+                    case 'quotient':
+                    result=num1+"/"+num2+"="+(num1/num2);break;
+
+                    case 'power':
+                    result=num1+"**"+num2+"="+(num1**num2);break;
+
+                    default:
+                        result='Invalid Operation';
+
+            }
+            document.getElementById('result').innerHTML='Result:'+result;
+        }
+    </script>
+</body>
+</html>
