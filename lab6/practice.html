@@ -29,5 +29,34 @@
             
         </div>
     </div>
+    <script>
+        function performanceOpration(operation)
+        {
+            let num1=parseFloat(document.getElementById('num1').value);
+            let num2=parseFloat(document.getElementById('num2').value);
+
+            let result;
+            switch(operation){
+                case "sum":
+                    result=num1+num2;break;
+                
+                    case "diff":
+                        result=num1-num2;break;
+                    
+                    case "product":
+                        result=num1*num2
+                        case 'remainder':
+                            result=num1%num2
+                        
+                    case "question":
+                        result=num1/num2
+
+                    case "power":
+                        result=num1+"** "+num2+"="+(num1**num2)
+
+            }
+            document.getElementById('result').innerHTML='result:'+result;
+        }
+    </script>
 </body>
 </html>
