@@ -4,26 +4,37 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        .conatiner{
+            background-color: lightblue;
+            line-height: 2;
+        }
+    </style>
 </head>
-<body>
+<body style="height: 100vh;">
     <div class="conatiner">
         <h2>Regeister Form</h2>
 
         <form action="">
             <label for="">Name</label>
-            <input type="text" name="" id="" placeholder="Enter Name" required>
+            <input type="text" name="" id="" placeholder="Enter Name" required><br>
 
             <label for="">Last Name</label>
-            <input type="text" name="" id="" placeholder="Enter Last Name" required>
+            <input type="text" name="" id="" placeholder="Enter Last Name" required><br>
 
             <label for="">Email</label>
-            <input type="email" name="" id="" placeholder="Enter email" required>
+            <input type="email" name="" id="" placeholder="Enter email" required><br>
 
             <label for="">Password</label>
-            <input type="password" name="" id="" placeholder="Enter Password" required>
+            <input type="password" name="" id="" placeholder="Enter Password" required><br>
 
             <label for="">Date</label>
-            <input type="date" required>
+            <input type="date" required><br>
 
             <label for="">Gender:</label>
             <div>
@@ -37,7 +48,7 @@
                 <input type="radio" name="" id="">
             </div>
 
-            <label for="">Hobies</label>
+            <label for="">Hobies:</label>
             <div>
                 <label for="">Cricket</label>
                 <input type="checkbox" name="" id="">
@@ -51,6 +62,21 @@
                 <label for="">Chating</label>
                 <input type="checkbox" name="" id="">
             </div>
+
+            <label for="">County:</label>
+            <select name="" id="">
+                <option value="">Select Country</option>
+                <option >India</option>
+                <option >UK</option>
+
+                <option >Russia</option>
+                <option >Shrilank</option>
+
+                <option >Yaraguppi</option>
+            </select><br>
+
+            <button>Register</button>
+            <button>Reset</button>
         </form>
     </div>
 </body>
