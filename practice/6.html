@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+
+        }
+        body{
+            text-align: center;
+            background-color: white;
+        }
+        .conatiner{
+            background-color: rgba(164, 9, 89, 0.118);
+            margin: 30px auto;
+            margin-left:120px;
+            margin-right: 120px;
+            padding: 30px;
+            width:600px;
+            display: inline-block;
+            line-height: 3;
+            border-radius: 10px;
+        }
+        input{
+            width: 600px;
+            padding: 5px;
+        }
+        .Buttons{
+            display: flex;
+            justify-content: space-between;
+         
+            
+        }
+        button{
+            padding: 8px;
+            margin: 7px;
+            background-color: lightblue;
+            color: white;
+        }
+        button:hover{
+            color: blue;
+            background-color: bisque;
+        }
+    </style>
+</head>
+<body>
+    <h1>Simple Calculator</h1>
+    <div class="conatiner">
+        <input type="number" name="num1" id="num1" placeholder="Enter num1"><br>
+        <input type="number" name="num2" id="num2" placeholder="Enter num2">
+
+        <div class="Buttons">
+            <button onclick="performOperation('sum')">Sum</button>
+            <button onclick="performOperation('diff')">Diff</button>
+            <button onclick="performOperation('product')">Product</button>
+            <button onclick="performOperation('division')">Division</button>
+            <button onclick="performOperation('remainder')">Remainder</button>
+            <button onclick="performOperation('square')">Square</button>
+            <button onclick="performOperation('squareroot')">Squareroot</button>
+            <button onclick="performOperation('power')">power</button>
+
+        </div>
+        <div class="result" id="result"></div>
+    </div>
+    <script>
+        function performOperation(operation){
+            let num1=parseFloat(document.getElementById('num1').value);
+            let num2=parseFloat(document.getElementById('num2').value);
+
+            let result;
+
+            switch(operation){
+
+                case 'sum':
+                    result=num1+ "+"+num2+"="+(num1+num2);break;
+
+                case "diff": 
+                     result=num1+ "-"+num2+"="+(num1-num2);break;
+
+                case "product":
+                     result=num1+ "*"+num2+"="+(num1*num2);break;
+
+                case "division": 
+                     result=num1+ "/"+num2+"="+(num1/num2);break;
+
+                case 'remainder': 
+                     result=num1+ "%"+num2+"="+(num1%num2);break;
+
+                case 'square':
+                     result="square of "+num1+"="+(num1**2) + "</br>"+"square of "+num2+"="+(num2**2);break;
+
+                case 'squareroot':
+                      result="squareroot of "+num1+"="+(Math.sqrt(num1)) + ","+"squareroot of "+num2+"="+(Math.sqrt(num2));break;
+
+                case 'power':
+                    result =num1+"^"+num2+"="+Math.pow(num1,num2);break;
+                
+                default:
+                    result='Invalid Operation'
+                }
+                document.getElementById('result').innerHTML="Result ="+result;
+        }
+    </script>
+</body>
+</html>
