@@ -1,0 +1,119 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eaf2f8;
+        }
+
+        .container {
+            width: 350px;
+            margin: 30px auto;
+            padding: 25px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        h2 {
+            text-align: center;
+            color: #24527a;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 9px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        .gender, .hobbies {
+            margin: 10px 0;
+        }
+
+        .gender input, .hobbies input {
+            width: auto;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            color: white;
+        }
+
+        .register {
+            background-color: green;
+        }
+
+        .reset {
+            background-color: red;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Registration Form</h2>
+
+    <form>
+        <label>First Name:</label>
+        <input type="text" placeholder="Enter first name" required>
+
+        <label>Last Name:</label>
+        <input type="text" placeholder="Enter last name" required>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter email" required>
+
+        <label>Password:</label>
+        <input type="password" placeholder="Enter password" required>
+
+        <label>Date of Birth:</label>
+        <input type="date" required>
+
+        <label>Gender:</label>
+        <div class="gender">
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+        </div>
+
+        <label>Hobbies:</label>
+        <div class="hobbies">
+            <input type="checkbox" name="hobby" value="Reading"> Reading
+            <input type="checkbox" name="hobby" value="Music"> Music
+            <input type="checkbox" name="hobby" value="Sports"> Sports
+            <input type="checkbox" name="hobby" value="Dancing"> Dancing
+        </div>
+
+        <label>Country:</label>
+        <select required>
+            <option value="">Select Country</option>
+            <option>India</option>
+            <option>USA</option>
+            <option>UK</option>
+            <option>Canada</option>
+            <option>Australia</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit" class="register">
+            Register
+        </button>
+
+        <button type="reset" class="reset">
+            Reset
+        </button>
+
+    </form>
+</div>
+
+</body>
+</html>
