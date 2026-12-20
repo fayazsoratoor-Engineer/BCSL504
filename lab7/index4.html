@@ -9,10 +9,56 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
+            
+        }
+        body{
+           
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+
+           
         }
         .conatiner{
-            background-color: lightblue;
+            background-color: rgb(188, 208, 215);
             line-height: 2;
+            width: 340px;
+          padding: 20px;
+          border-radius: 20px;
+            
+        }
+        label{
+            font-size: 15px;
+        }
+
+        input[type= "text"],input[type= "email"],input[type= "password"],input[type= "date"]{
+            width: 270px;
+            padding: 10px;
+            border-radius: 5px;
+            border: 1px solid bisque;
+           
+            
+            
+        }
+        h2{
+            text-align: center;
+            color: rgb(114, 44, 125);
+            font-weight:800;
+        }
+
+        button{
+            color: rgb(44, 21, 157);
+            background-color: bisque;
+            width: 80px;
+            height: 30px;
+            position: relative;
+            left: 50px;
+            
+        }
+        button:hover{
+            background-color: rgb(128, 106, 133);
+            color: blue;
         }
     </style>
 </head>
@@ -21,19 +67,19 @@
         <h2>Regeister Form</h2>
 
         <form action="">
-            <label for="">Name</label>
+            <label for="">Name:</label><br>
             <input type="text" name="" id="" placeholder="Enter Name" required><br>
 
-            <label for="">Last Name</label>
+            <label for="">Last Name:</label><br>
             <input type="text" name="" id="" placeholder="Enter Last Name" required><br>
 
-            <label for="">Email</label>
+            <label for="">Email:</label><br>
             <input type="email" name="" id="" placeholder="Enter email" required><br>
 
-            <label for="">Password</label>
+            <label for="">Password:</label><br>
             <input type="password" name="" id="" placeholder="Enter Password" required><br>
 
-            <label for="">Date</label>
+            <label for="">Date:</label><br>
             <input type="date" required><br>
 
             <label for="">Gender:</label>
@@ -48,7 +94,7 @@
                 <input type="radio" name="" id="">
             </div>
 
-            <label for="">Hobies:</label>
+            <label for="">Hobbies:</label>
             <div>
                 <label for="">Cricket</label>
                 <input type="checkbox" name="" id="">
